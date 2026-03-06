@@ -1,0 +1,29 @@
+# Secrets
+.env
+*.env
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+.pytest_cache/README.md
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# Models (large binary files — store in blob storage for production)
+saved_models/*.pkl
+saved_models/*.joblib
+
+# IDE
+.vscode/settings.json
+.idea/
+
+# Streamlit
+.streamlit/credentials.toml
+
+# OS
+Thumbs.db
+.DS_Store
